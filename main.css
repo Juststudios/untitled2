@@ -1,0 +1,240 @@
+:root{
+    --bs-bluel: #2a5d84;
+}
+
+
+nav{
+    background: #2a5d84;
+    overflow: hidden;
+}
+p.pogin{
+    color:#f2f2ff !important;
+}
+a{
+    text-decoration:none;
+    color:#f2f2f2;
+    float:left;
+    text-align:center;
+    padding:14px 16px;
+    font-size:17px;
+}
+.h2ogin{
+    color:#f2f2f2;
+    text-align: center;
+}
+a:hover{
+    background-color: green;
+    color:#f2f2f2;
+}
+
+a:active{
+    background-color:green;
+    color:#f2f2f2;
+}
+
+a.active{
+    background-color:green;
+    color:#f2f2f2;
+}
+
+ul{
+    padding:0;
+    margin:0;
+    display: block;
+}
+
+body {
+    background: #333333;
+    color: #555555;
+    padding: 0;
+    margin: 0;
+    font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif;
+    font-weight: normal;
+    font-style: normal;
+    line-height: 1;
+    position: relative;
+    cursor: default;
+}
+
+
+body.bodylogin{
+    background: #ffffff; !important;
+    color: #f2f2f2;
+    width: 100vw;
+    height: 100vh;
+}
+#login{
+    align-self: center;
+    align-items: center;
+    background: #2a5d84;
+    display:flex;
+    justify-content: center;
+    margin: 10% auto;
+    margin-top: 20% !important;
+    margin-bottom: 20% !important;
+    width: 15em;
+    height: 20em;
+    padding-left: 10%;
+    padding-right: 10%;
+    padding-bottom: 3em;
+    padding-top: 3em;
+    border-radius: 3em;
+    position: relative;
+
+}
+form{
+    align-self: center;
+    align-items: center;
+    background: #2a5d84;
+    border: none;
+    /*border-radius: 1.5em;*/
+
+}
+
+input{
+    background: #ffffff;
+    width: 15em;
+    height: 3.5em;
+    color: black;
+    margin: 0.5em;
+    padding: 0.5em;
+    border-radius: 1.5em;
+
+}
+
+input:-internal-autofill-selected {
+    appearance: menulist-button;
+    background-image: none !important;
+    background-color: light-dark(rgb(232, 240, 254), rgba(70, 90, 126, 0.4)) !important;
+    color: fieldtext !important;
+}
+
+input[type="password" i] {
+    -webkit-text-security: disc !important;
+    padding-block: 1px;
+    padding-inline: 2px;
+}
+
+input[type="email" i] {
+    padding-block: 1px;
+    padding-inline: 2px;
+}
+
+/*input[type="password"]:invalid {*/
+/*    color: red;*/
+/*}*/
+/* input[type="email"]:invalid {*/
+/*     border-color: red;*/
+/* }*/
+
+/*  input[type="password"]:valid {*/
+/*      border-color: green;*/
+/*  }*/
+
+  input[type="submit"]{
+      background: #2a5d84;
+      width: 15em;
+      height: 2em;
+      color: white;
+      margin: 0.5em;
+      padding: 0.5em;
+      border-radius: 1.5em;
+  }
+ input[type="submit"]:hover{
+     background: #1f3c52;
+ }
+ input[type="submit"]:active{
+     background: #1f3c52;
+ }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+{}
