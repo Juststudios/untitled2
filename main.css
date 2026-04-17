@@ -10,6 +10,7 @@ nav{
 p.pogin{
     color:#f2f2ff !important;
 }
+
 a{
     text-decoration:none;
     color:#f2f2f2;
@@ -54,15 +55,20 @@ body {
     line-height: 1;
     position: relative;
     cursor: default;
+    width: 100vw;
+    height: 100vh;
 }
 
 
 body.bodylogin{
     background: #ffffff; !important;
     color: #f2f2f2;
-    width: 100vw;
-    height: 100vh;
 }
+
+body.bsignup{
+rgb(30, 31, 32)
+}
+
 #login{
     align-self: center;
     align-items: center;
@@ -80,8 +86,34 @@ body.bodylogin{
     padding-top: 3em;
     border-radius: 3em;
     position: relative;
-
+    
 }
+#divname{
+    align-self: center;
+    align-items: center;
+    background-color:rgb(14, 14, 14);
+    display:flex;
+    justify-content: center;
+    color:#f2f2f2;
+    margin: 10% auto;
+    margin-top: 10% auto!important;
+    /* margin-bottom: 50% auto !important; */
+    width: 23em;
+    height: 25em;
+    padding-left: 10%;
+    padding-right: 10%;
+    padding-bottom: 3em;
+    padding-top: 3em;
+    border-radius: 10%;
+    position: relative;}
+
+#formname{
+    background-color:rgb(14, 14, 14);
+    align-items:center;
+    align-self: center;
+    border:none;
+}
+
 form{
     align-self: center;
     align-items: center;
@@ -145,6 +177,118 @@ input[type="email" i] {
  }
  input[type="submit"]:active{
      background: #1f3c52;
+ }
+
+ #firstname{
+    background-color:rgb(14, 14, 14);
+        width: 25em;
+        height: 3.5em;
+        color: rgb(255, 255, 255);
+        margin: 1.5em;
+        padding: 0.5em;
+        border-radius: .35em;  
+        border-style: double;
+        border: 0.1px solid;
+        border-color: #f2f2f2;
+ }
+ #lastname{
+    background-color:rgb(14, 14, 14);
+        width: 25em;
+        height: 3.5em;
+        color: rgb(255, 255, 255);
+        margin: 1.5em;
+        padding: 0.5em;
+        border-radius: .35em;
+        border: 0.1px solid;
+        border-color: #f2f2f2;
+ }
+ #password{
+    background-color:rgb(14, 14, 14);
+        width: 25em;
+        height: 3.5em;
+        color: rgb(255, 255, 255);
+        margin: 1.5em;
+        padding: 0.5em;
+        border-radius: .35em;  
+        border-style: double;
+        border: 0.1px solid;
+        border-color: #f2f2f2;
+ }
+ #email{
+    background-color:rgb(14, 14, 14);
+        width: 25em;
+        height: 3.5em;
+        color: rgb(255, 255, 255);
+        margin: 1.5em;
+        padding: 0.5em;
+        border-radius: .35em;  
+        border-style: double;
+        border: 0.1px solid;
+        border-color: #f2f2f2;
+ }
+ #age{
+    background-color:rgb(14, 14, 14);
+        width: 25em;
+        height: 3.5em;
+        color: rgb(255, 255, 255);
+        margin: 1.5em;
+        padding: 0.5em;
+        border-radius: .35em;  
+        border-style: double;
+        border: 0.1px solid;
+        border-color: #f2f2f2;
+ }
+#username{
+    background-color:rgb(14, 14, 14);
+    width: 25em;
+    height: 3.5em;
+    color: rgb(255, 255, 255);
+    margin: 1.5em;
+    padding: 0.5em;
+    border-radius: .35em;
+    border-style: double;
+    border: 0.1px solid;
+    border-color: #f2f2f2;
+}
+#password{
+    background-color:rgb(14, 14, 14);
+    width: 25em;
+    height: 3.5em;
+    color: rgb(255, 255, 255);
+    margin: 1.5em;
+    padding: 0.5em;
+    border-radius: .35em;
+    border-style: double;
+    border: 0.1px solid;
+    border-color: #f2f2f2;
+}
+
+ input[type="radio" i]{
+    size: 1px;
+    background: #1f3c52;
+    cursor: default;
+    appearance: auto;
+    box-sizing: border-box;
+    margin: 3px 3px 0px 5px;
+    padding: initial;
+    border: initial;
+     width: 1em;
+     height: 1em;
+ }
+label{
+    color: #f2f2f2;
+    margin: 0.5em;
+    padding: 0.5em;
+    font-size: medium;
+    font-style: normal;
+    font-weight: 200;
+}
+
+ ::placeholder{
+    color: rgba(255, 255, 255, 0.697);
+    font-size: medium;
+    font-style: normal;
+    font-weight: 200;
  }
 
 
